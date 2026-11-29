@@ -2,9 +2,9 @@
 
 ## ▶ 플레이 영상
 
-https://github.com/user-attachments/assets/bc5ad5d5-4c70-4f68-b3c0-7cd08c437df9
+<p align="center"><a href="https://github.com/WhySongSerious/Masterless-TombOfTheGuardian/raw/main/docs/media/Masterless_gameplay.mp4"><img src="docs/media/gameplay_preview.gif" width="720" alt="플레이 영상 미리보기 (눌러서 재생)"></a></p>
 
-<p align="center">플레이 트레일러 · 2분 13초</p>
+<p align="center"><a href="https://github.com/WhySongSerious/Masterless-TombOfTheGuardian/raw/main/docs/media/Masterless_gameplay.mp4"><b>▶ 플레이 영상 보기</b></a> · 성우 해설 · 1분 35초 · S등급 승리 판</p>
 
 # 수호자의 무덤 · Masterless: Tomb of the Guardian
 
